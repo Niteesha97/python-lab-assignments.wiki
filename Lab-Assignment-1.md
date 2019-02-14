@@ -9,12 +9,27 @@
 ### PARTNER NAME : RISHITHA BOBBA
 ### PARTNER ID : 
 
+
 ## OBJECTIVES
+* The main objective  is to learn python programming and their Sets and Dictionaries, OOP's Concepts like Inheritance and 
+Numpy library 
+
+## TASKS
 * To write a program which computes the net amount of a bank account based on the transaction log which is taken from the c 
   console input and the transactions should be of deposits and withdraws.
+
+
+
 * Take a list of tuples and create a dictionary with keys as names and values as list which should be in sorted order. 
+
+
+
 * Take a list of students who are attending the class python and web application and find the list os students attending both the classes and who are not common in both the classses.
+
+
 * Given a string, find the longest substring without repeating characters along with the length.
+
+
 * Write a python program to create a airline booking reservation system which should have
   1. At least five classes
   2. init_constructor in all the classes
@@ -24,5 +39,11 @@
   6. use of one private data member
   7. use of multiple inheritance
   8. creation of instances of all classes and show relation between them.
+
+* Program a code which download a webpage contains a table using Request library, then parse the page using Beautiful soup library. You should save the information about the states and their capitals in a file. 
+
+
+
+
 
  

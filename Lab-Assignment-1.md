@@ -43,6 +43,22 @@ Numpy library
 
 * Program a code which download a webpage contains a table using Request library, then parse the page using Beautiful soup library. You should save the information about the states and their capitals in a file. 
 
+![](https://github.com/saidivyachennupati/python_lab/blob/master/Lab1/documentation/6.jpg?raw=true)
+
+
+
+## Conclusion
+
+The programs that are done above makes us familiar with the basic concepts of python. All the necessary topics relating to the basic operations in python are understood.
+
+## References
+
+* https://www.tutorialspoint.com/python/index.htm
+* https://stackoverflow.com/
+* https://medium.com/analytics-vidhya/web-scraping-wiki-tables-using-beautifulsoup-and-python-6b9ea26d8722
+
+
+
 
 
 

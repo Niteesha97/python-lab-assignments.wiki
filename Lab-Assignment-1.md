@@ -40,6 +40,8 @@ Numpy library
   7. use of multiple inheritance
   8. creation of instances of all classes and show relation between them.
 
+![](https://github.com/saidivyachennupati/python_lab/blob/master/Lab1/documentation/5.jpg?raw=true)
+
 
 * Program a code which download a webpage contains a table using Request library, then parse the page using Beautiful soup library. You should save the information about the states and their capitals in a file. 
 

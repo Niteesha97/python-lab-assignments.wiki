@@ -4,10 +4,7 @@
 ### CLASS ID : 20
 ### PARTNER NAME : SAI DIVYA CHENNUPATI
 ### PARTNER ID : 7
-### PARTNER NAME :NAGA BINDU MADHUMANCHI
-### PARTNER ID : 21
-### PARTNER NAME : RISHITHA BOBBA
-### PARTNER ID : 
+
 
 
 ## OBJECTIVES
@@ -15,8 +12,10 @@
 Numpy library 
 
 ## TASKS
-* To write a program which computes the net amount of a bank account based on the transaction log which is taken from the c 
+* To write a program which computes the net amount of a bank account based on the transaction log which is taken from the 
   console input and the transactions should be of deposits and withdraws.
+![](https://github.com/saidivyachennupati/python_lab/blob/master/Lab1/documentation/1.jpg?raw=true)
+
 
 
 
@@ -41,6 +40,12 @@ Numpy library
   8. creation of instances of all classes and show relation between them.
 
 * Program a code which download a webpage contains a table using Request library, then parse the page using Beautiful soup library. You should save the information about the states and their capitals in a file. 
+
+
+
+
+
+
 
 
 

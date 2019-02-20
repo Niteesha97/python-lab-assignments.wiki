@@ -23,8 +23,7 @@ Numpy library
 
 * Take a list of students who are attending the class python and web application and find the list os students attending both the classes and who are not common in both the classses.
 
-![](https://github.com/saidivyachennupati/python_lab/blob/master/Lab1/documentation/3.jpg?raw=true)
-
+![](https://github.com/Niteesha97/python-lab-assignments/blob/master/lab%201/documentation/a3.jpeg)
 
 * Given a string, find the longest substring without repeating characters along with the length.
 

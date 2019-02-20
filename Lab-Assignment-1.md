@@ -55,7 +55,7 @@ In the above program I have created the airline reservation system program where
 
 ![](https://github.com/Niteesha97/python-lab-assignments/blob/master/lab%201/documentation/a6.PNG)
 
-
+In the above program I have downloaded the webpage which contains a table which is the list of states and territories of te united states and we parse the page pusing the beautiful soup library. i have kept the html code in the text file. In the ouput we get the capital and state of the states
 
 
 ## Conclusion

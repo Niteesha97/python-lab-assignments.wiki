@@ -15,7 +15,7 @@ Numpy library
 * To write a program which computes the net amount of a bank account based on the transaction log which is taken from the 
   console input and the transactions should be of deposits and withdraws.
 
-![](https://github.com/saidivyachennupati/python_lab/blob/master/Lab1/documentation/1.jpg?raw=true)
+![](https://github.com/Niteesha97/python-lab-assignments/blob/master/lab%201/documentation/a1.jpeg)
 
 * Take a list of tuples and create a dictionary with keys as names and values as list which should be in sorted order. 
 

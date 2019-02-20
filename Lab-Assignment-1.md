@@ -19,7 +19,7 @@ Numpy library
 
 * Take a list of tuples and create a dictionary with keys as names and values as list which should be in sorted order. 
 
-![](https://github.com/saidivyachennupati/python_lab/blob/master/Lab1/documentation/2.jpg?raw=true)
+![](https://github.com/Niteesha97/python-lab-assignments/blob/master/lab%201/documentation/a2.jpeg)
 
 * Take a list of students who are attending the class python and web application and find the list os students attending both the classes and who are not common in both the classses.
 

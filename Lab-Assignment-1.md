@@ -27,7 +27,7 @@ Numpy library
 
 * Given a string, find the longest substring without repeating characters along with the length.
 
-![](https://github.com/saidivyachennupati/python_lab/blob/master/Lab1/documentation/4.jpg?raw=true)
+![](https://github.com/Niteesha97/python-lab-assignments/blob/master/lab%201/documentation/a4.jpeg)
 
 * Write a python program to create a airline booking reservation system which should have
   1. At least five classes
